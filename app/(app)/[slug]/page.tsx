@@ -5,6 +5,11 @@ import BlockRenderer from "@/components/block-renderer";
 import LivePreview from "@/components/live-preview";
 import { getGlobalConfig, getPageBySlug } from "@/payload/fetcher";
 
+// @next-codemod-ignore Cache Components adoption: this segment temporarily allows blocking.
+// Remove this opt-out after verifying the segment passes validation without it.
+// See: https://nextjs.org/docs/app/guides/migrating-to-cache-components
+export const instant = false;
+
 type Props = {
   params: Promise<{
     slug: string;

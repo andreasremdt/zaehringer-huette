@@ -6,12 +6,12 @@ const NEXT_PUBLIC_SERVER_URL = process.env.VERCEL_PROJECT_PRODUCTION_URL
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  experimental: {
-    reactCompiler: true,
-  },
+  reactCompiler: true,
+  cacheComponents: true,
   serverExternalPackages: ["pdfkit"],
   reactStrictMode: true,
   images: {
+    dangerouslyAllowLocalIP: true,
     remotePatterns: [NEXT_PUBLIC_SERVER_URL].map((item) => {
       const url = new URL(item);
 
