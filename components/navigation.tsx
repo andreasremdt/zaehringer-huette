@@ -65,13 +65,17 @@ export default function Navigation() {
           Galerie
         </Link>
         <Link
-          href="/reservieren#preise"
+          href="https://www.mein-schwarzwaldhaeusle.de/unterkuenfte/zaehringer-huette?adults=2"
+          target="_blank"
+          rel="noopener nofollow noreferrer"
           className="py-2 text-sm font-medium uppercase transition-colors ease-in-out hover:text-primary-200"
         >
           Preise
         </Link>
         <Link
-          href="/reservieren"
+          href="https://www.mein-schwarzwaldhaeusle.de/unterkuenfte/zaehringer-huette?adults=2"
+          target="_blank"
+          rel="noopener nofollow noreferrer"
           className="flex h-12 md:h-10 items-center rounded-md border border-white px-8 text-sm md:text-xs font-medium uppercase transition-colors ease-in-out hover:border-primary-200 hover:text-primary-200 md:px-6 lg:h-12 lg:text-sm"
         >
           Reservieren

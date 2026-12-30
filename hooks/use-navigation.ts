@@ -49,7 +49,7 @@ export default function useNavigation() {
     function handleClick(event: MouseEvent) {
       const target = event.target as HTMLElement;
 
-      if (ref.current?.contains(target) && target.hasAttribute("href")) {
+      if (ref.current?.contains(target) && target.hasAttribute("href") && visible) {
         close();
       }
     }

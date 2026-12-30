@@ -10,6 +10,7 @@ const nextConfig = {
   cacheComponents: true,
   serverExternalPackages: ["pdfkit"],
   reactStrictMode: true,
+  agentRules: false,
   images: {
     dangerouslyAllowLocalIP: true,
     remotePatterns: [NEXT_PUBLIC_SERVER_URL].map((item) => {
