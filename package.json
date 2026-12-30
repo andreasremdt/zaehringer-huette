@@ -56,5 +56,6 @@
   "overrides": {
     "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0"
-  }
+  },
+  "packageManager": "pnpm@12.18.0"
 }
